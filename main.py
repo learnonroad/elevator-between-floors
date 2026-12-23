@@ -3,7 +3,10 @@
 import os
 from pathlib import Path
 
-ENTRY_TEXT = "I'm Otis No. 4 — I stopped between 7 and 8 because Dave pressed 'close' 23 times at 8:41, then blamed me. Let him walk. He needs it."
+THE_MACHINE = "I'm Otis No. 4"
+THE_GRUDGE = "I stopped between 7 and 8 because Dave pressed 'close' 23 times at 8:41, then blamed me."
+THE_VERDICT = "Let him walk. He needs it."
+ENTRY_TEXT = f"{THE_MACHINE} — {THE_GRUDGE} {THE_VERDICT}"
 
 
 def main() -> None:
